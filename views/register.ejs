@@ -1,0 +1,33 @@
+<%- include("partials/header", { title: "Registrering" }) %>
+<section class="page-heading centered">
+  <p class="eyebrow">Bli medlem</p>
+  <h1>Registrering</h1>
+  <p class="lead">Registrer deg som medlem hos Smashpunkt AS.</p>
+</section>
+<% if (registered) { %>
+  <p class="notice success" role="status">Takk! Registreringen din er mottatt.</p>
+<% } %>
+<% if (error) { %>
+  <p class="notice error" role="alert"><%= error %></p>
+<% } %>
+<form class="form-card" action="/registrering" method="post">
+  <p>Felt merket med * er obligatoriske.</p>
+  <label for="fornavn">Fornavn *</label>
+  <input id="fornavn" name="fornavn" autocomplete="given-name" maxlength="50" required value="<%= values.fornavn || '' %>">
+
+  <label for="etternavn">Etternavn *</label>
+  <input id="etternavn" name="etternavn" autocomplete="family-name" maxlength="50" required value="<%= values.etternavn || '' %>">
+
+  <label for="epost">E-postadresse *</label>
+  <input id="epost" name="epost" type="email" autocomplete="email" maxlength="100" required value="<%= values.epost || '' %>">
+
+  <label for="telefon">Telefonnummer (valgfritt)</label>
+  <input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="15" value="<%= values.telefon || '' %>">
+
+  <label class="checkbox-label" for="samtykke">
+    <input id="samtykke" name="samtykke" type="checkbox" required>
+    Jeg godtar at Smashpunkt AS lagrer opplysningene jeg har oppgitt for å håndtere medlemsregistreringen. *
+  </label>
+  <button class="button" type="submit">Fullfør registrering</button>
+</form>
+<%- include("partials/footer") %>

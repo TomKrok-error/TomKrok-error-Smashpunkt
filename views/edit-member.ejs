@@ -1,0 +1,32 @@
+<%- include("partials/header", { title: "Rediger medlem" }) %>
+<section class="page-heading">
+  <p class="eyebrow">Intern visning · Medlemmer</p>
+  <h1>Rediger medlem #<%= member.id %></h1>
+  <p class="lead">Oppdater medlemsopplysningene.</p>
+</section>
+
+<% if (error) { %>
+  <p class="notice error" role="alert"><%= error %></p>
+<% } %>
+
+<form class="form-card" action="/resepsjon/medlemmer/<%= member.id %>/rediger" method="post">
+  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+
+  <label for="fornavn">Fornavn *</label>
+  <input id="fornavn" name="fornavn" autocomplete="given-name" maxlength="50" required value="<%= values.fornavn || '' %>">
+
+  <label for="etternavn">Etternavn *</label>
+  <input id="etternavn" name="etternavn" autocomplete="family-name" maxlength="50" required value="<%= values.etternavn || '' %>">
+
+  <label for="epost">E-postadresse *</label>
+  <input id="epost" name="epost" type="email" autocomplete="email" maxlength="100" required value="<%= values.epost || '' %>">
+
+  <label for="telefon">Telefonnummer (valgfritt)</label>
+  <input id="telefon" name="telefon" type="tel" autocomplete="tel" maxlength="15" value="<%= values.telefon || '' %>">
+
+  <div class="form-actions">
+    <button class="button" type="submit">Lagre endringer</button>
+    <a class="button button-secondary" href="/resepsjon">Avbryt</a>
+  </div>
+</form>
+<%- include("partials/footer") %>

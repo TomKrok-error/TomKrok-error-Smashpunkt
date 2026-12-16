@@ -1,0 +1,5 @@
+USE smashpunkt;
+
+ALTER TABLE registrerte_brukere
+  ADD COLUMN endret_dato TIMESTAMP NULL DEFAULT NULL
+  ON UPDATE CURRENT_TIMESTAMP;

@@ -1,0 +1,65 @@
+<%- include("partials/header", { title: "Resepsjon" }) %>
+<p class="eyebrow">Intern visning · Medlemmer</p>
+<h1>Resepsjonsoversikt</h1>
+<p class="lead">Se og administrer registrerte medlemmer.</p>
+
+<% if (notice) { %>
+  <p class="notice success" role="status"><%= notice %></p>
+<% } %>
+
+<section class="stat-card" aria-label="Antall registrerte medlemmer">
+  <h2>Totalt antall registrerte</h2>
+  <p class="stat-number"><%= total %></p>
+</section>
+
+<section aria-labelledby="members-heading">
+  <div class="section-heading">
+    <div>
+      <h2 id="members-heading">Medlemmer</h2>
+      <p>Medlemsopplysninger er bare tilgjengelige for innlogget resepsjon.</p>
+    </div>
+  </div>
+  <div class="member-table-wrap">
+    <table class="member-table">
+      <caption class="visually-hidden">Registrerte medlemmer med redigerings- og slettevalg</caption>
+      <thead>
+        <tr>
+          <th scope="col">ID</th>
+          <th scope="col">Navn</th>
+          <th scope="col">E-post</th>
+          <th scope="col">Telefon</th>
+          <th scope="col">Registrert</th>
+          <th scope="col">Sist endret</th>
+          <th scope="col"><span class="visually-hidden">Handlinger</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (members.length === 0) { %>
+          <tr>
+            <td colspan="7">Ingen medlemmer er registrert ennå.</td>
+          </tr>
+        <% } %>
+        <% members.forEach((member) => { %>
+          <tr>
+            <td>#<%= member.id %></td>
+            <td><%= member.fornavn %> <%= member.etternavn %></td>
+            <td><a href="mailto:<%= member.epost %>"><%= member.epost %></a></td>
+            <td><%= member.telefon || "—" %></td>
+            <td><%= new Date(member.registrert_dato).toLocaleString("nb-NO", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }) %></td>
+            <td><%= member.endret_dato ? new Date(member.endret_dato).toLocaleString("nb-NO", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "—" %></td>
+            <td>
+              <div class="member-actions">
+                <a class="button button-small button-secondary" href="/resepsjon/medlemmer/<%= member.id %>/rediger">Rediger</a>
+                <form action="/resepsjon/medlemmer/<%= member.id %>/slett" method="post" onsubmit="return confirm('Er du sikker på at du vil slette dette medlemmet?');">
+                  <input type="hidden" name="_csrf" value="<%= csrfToken %>">
+                  <button class="button button-small button-danger" type="submit">Slett</button>
+                </form>
+              </div>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</section>
+<%- include("partials/footer") %>

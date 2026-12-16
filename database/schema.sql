@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS smashpunkt
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE smashpunkt;
+
+CREATE TABLE IF NOT EXISTS registrerte_brukere (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  fornavn VARCHAR(50) NOT NULL,
+  etternavn VARCHAR(50) NOT NULL,
+  epost VARCHAR(254) NOT NULL,
+  telefon VARCHAR(30) NULL,
+  samtykke_gitt BOOLEAN NOT NULL,
+  registrert_dato TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  endret_dato TIMESTAMP NULL DEFAULT NULL ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_registrerte_brukere_epost (epost)
+);
