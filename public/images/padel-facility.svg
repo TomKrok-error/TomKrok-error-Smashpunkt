@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Smashpunkt padelanlegg</title>
+  <desc id="desc">En stilisert illustrasjon av padelbaner ved siden av en kafé og et grønt uteområde.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c9e6d9"/>
+      <stop offset="1" stop-color="#eff4df"/>
+    </linearGradient>
+    <linearGradient id="court" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#349475"/>
+      <stop offset="1" stop-color="#13573f"/>
+    </linearGradient>
+    <pattern id="glass" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M0 0h26M0 0v26" fill="none" stroke="#eafff1" stroke-opacity=".22" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1100" fill="#e9efe5"/>
+  <rect width="900" height="520" fill="url(#sky)"/>
+  <circle cx="723" cy="119" r="52" fill="#f5d681" opacity=".9"/>
+  <path d="M0 422 150 278l95 91 150-164 150 161 100-109 255 184v183H0z" fill="#a8c9af"/>
+  <path d="M0 469 205 334l124 103 201-171 165 175 119-80 86 55v151H0z" fill="#779d83"/>
+  <path d="M0 507h900v120H0z" fill="#73886e"/>
+  <g fill="#416d4d">
+    <path d="M63 384h33l-16-102zM44 407h71l-36-80z"/>
+    <path d="M786 393h36l-18-117zM764 421h80l-40-91z"/>
+    <path d="M114 445h34l-17-107zM93 467h76l-38-79z"/>
+  </g>
+  <rect x="0" y="565" width="900" height="330" fill="#f7f5eb"/>
+  <path d="M0 565 900 565 900 612 0 612z" fill="#23473a"/>
+  <path d="M27 620h525v240H27z" fill="#1d7555"/>
+  <path d="M41 634h496v213H41z" fill="url(#court)" stroke="#f3f4dc" stroke-width="4"/>
+  <path d="M289 634v213M41 740h496M165 634v213M413 634v213" fill="none" stroke="#f3f4dc" stroke-width="4"/>
+  <path d="M41 634h496v213H41z" fill="url(#glass)" stroke="#e7fff0" stroke-width="6"/>
+  <path d="M69 621v240M289 621v240M509 621v240M34 740h510" fill="none" stroke="#edf9ef" stroke-width="3" opacity=".8"/>
+  <path d="M561 620h312v240H561z" fill="#d9b178"/>
+  <path d="M561 620h312v42H561z" fill="#73503b"/>
+  <text x="717" y="648" fill="#fff9e8" font-family="system-ui, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="3">KAFÉ</text>
+  <rect x="591" y="689" width="111" height="115" rx="3" fill="#e6f1dc"/>
+  <rect x="721" y="689" width="124" height="115" rx="3" fill="#b9d6c3"/>
+  <path d="M603 786h87M733 786h100" stroke="#6b8a73" stroke-width="5"/>
+  <path d="M27 860h846v28H27z" fill="#d8c49c"/>
+  <rect y="895" width="900" height="205" fill="#94ad76"/>
+  <path d="M0 991c166-77 302-64 437 8s299 72 463-2v103H0z" fill="#839d68"/>
+  <g transform="translate(604 916)">
+    <path d="M0 44h180" stroke="#684e39" stroke-width="11"/>
+    <path d="M15 44v88M165 44v88" stroke="#684e39" stroke-width="9"/>
+    <path d="M35 44V12h112v32" fill="#d6b27c" stroke="#684e39" stroke-width="6"/>
+    <path d="M67 11V-9M125 11V-9" stroke="#684e39" stroke-width="6"/>
+    <circle cx="68" cy="-19" r="11" fill="#e7b44f"/>
+    <circle cx="125" cy="-19" r="11" fill="#e7b44f"/>
+  </g>
+  <g fill="#3c6547">
+    <circle cx="101" cy="968" r="34"/><circle cx="136" cy="954" r="42"/><circle cx="173" cy="970" r="31"/>
+    <circle cx="820" cy="970" r="37"/><circle cx="858" cy="954" r="43"/>
+  </g>
+  <g fill="#70513b">
+    <path d="M130 991h12v59h-12zM847 989h12v61h-12z"/>
+  </g>
+  <path d="M0 1078h900v22H0z" fill="#284c3b"/>
+</svg>

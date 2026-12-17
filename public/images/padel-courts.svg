@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">Padel i Smashpunkt</title>
+  <desc id="desc">En moderne padelbane med glassvegger, taklys og spillere i aktivitet.</desc>
+  <defs>
+    <linearGradient id="ceiling" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#172c29"/>
+      <stop offset="1" stop-color="#31564b"/>
+    </linearGradient>
+    <linearGradient id="backWall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d5e8dc"/>
+      <stop offset="1" stop-color="#8fb5a0"/>
+    </linearGradient>
+    <linearGradient id="playingSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#37a17c"/>
+      <stop offset="1" stop-color="#176548"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2fff8" stop-opacity=".58"/>
+      <stop offset=".48" stop-color="#d1f2e0" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#eafff3" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c1d1c6"/>
+      <stop offset="1" stop-color="#e7ece5"/>
+    </linearGradient>
+    <pattern id="mesh" width="17" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 0h17M0 0v17" fill="none" stroke="#f4fff8" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="#dfe9e1"/>
+  <path d="M0 0h1200v360H0z" fill="url(#ceiling)"/>
+  <path d="m0 0 600 115L1200 0v36L600 151 0 36z" fill="#426459"/>
+  <path d="m0 70 600 112 600-112v25L600 207 0 95z" fill="#233d36"/>
+  <path d="M0 192 600 253l600-61v171l-600 59L0 363z" fill="url(#backWall)"/>
+  <path d="m0 192 600 61v161L0 363z" fill="#c6ded0"/>
+  <path d="m600 253 600-61v171l-600 59z" fill="#a8cbb8"/>
+
+  <g opacity=".7" stroke="#6b9180" stroke-width="5">
+    <path d="M170 212v132M370 233v128M830 233v128M1030 212v132"/>
+  </g>
+  <g fill="#f3f5d2">
+    <path d="m112 116 180 33-5 12-181-34z"/>
+    <path d="m448 177 144 15-2 12-144-15z"/>
+    <path d="m610 192 144-15 2 12-144 15z"/>
+    <path d="m908 149 180-33 6 11-181 34z"/>
+  </g>
+  <g fill="#fff5c8" opacity=".22">
+    <path d="m115 128 165 30-117 204H0z"/>
+    <path d="m1035 128-165 30 117 204h163z"/>
+  </g>
+
+  <path d="M0 363 600 422l600-59v337H0z" fill="url(#floor)"/>
+  <ellipse cx="600" cy="650" rx="520" ry="27" fill="#273f35" opacity=".24" filter="url(#shadow)"/>
+  <path d="M74 343 600 293l526 50v278l-526 63-526-63z" fill="#173c31"/>
+  <path d="m92 358 508-48 508 48v245l-508 61-508-61z" fill="url(#playingSurface)"/>
+  <path d="m92 358 508-48v306l-508-61z" fill="#278466"/>
+  <path d="m600 310 508 48v245l-508 61z" fill="#1d7254"/>
+  <path d="m92 358 508-48 508 48-508 49z" fill="#48aa84" opacity=".57"/>
+  <path d="m92 358 508 49v257L92 603z" fill="url(#mesh)"/>
+  <path d="m600 407 508-49v245l-508 61z" fill="url(#mesh)"/>
+
+  <g fill="none" stroke="#f8f6df" stroke-width="5" opacity=".96">
+    <path d="m153 368 447-42 447 42v207l-447 54-447-54z"/>
+    <path d="m377 347 223-21 223 21v228l-223 27-223-27z"/>
+    <path d="M600 326v331M153 472l447 34 447-34"/>
+  </g>
+
+  <g fill="url(#glass)" stroke="#effff5" stroke-width="4">
+    <path d="m74 343 526-50v-16L74 326z"/>
+    <path d="m600 293 526 50v-17l-526-49z"/>
+    <path d="m74 343 18 15v245l-18 18z"/>
+    <path d="m1126 343-18 15v245l18 18z"/>
+  </g>
+  <path d="M600 294v323" fill="none" stroke="#eafff2" stroke-width="5" opacity=".72"/>
+  <path d="m91 365 509-47 509 47" fill="none" stroke="#fff" stroke-width="3" opacity=".75"/>
+  <path d="M107 386v193M1093 386v193" fill="none" stroke="#d7f0e2" stroke-width="2" opacity=".6"/>
+
+  <g stroke="#f2f7e6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(340 404)">
+      <circle cx="0" cy="-35" r="13" fill="#d8a57e" stroke="none"/>
+      <path d="m-4-20-15 60 22 3 16-55z" fill="#efcb64" stroke="none"/>
+      <path d="m-13-5-28 29M9-6l27 18M-9 40l-17 43M1 41l20 38"/>
+      <path d="m36 11 15-8 12 22-16 8z" fill="none"/>
+    </g>
+    <g transform="translate(812 428) scale(.9)">
+      <circle cx="0" cy="-35" r="13" fill="#8d6048" stroke="none"/>
+      <path d="m-9-20 24 2 12 52-31 6-14-38z" fill="#e8f0df" stroke="none"/>
+      <path d="m-9-5-22 24M17-4l26-30M-3 39l-25 43M13 39l17 43"/>
+      <path d="m42-38 10-13 18 14-10 15z" fill="none"/>
+    </g>
+  </g>
+  <circle cx="685" cy="414" r="8" fill="#e6c85b" stroke="#fff5cd" stroke-width="2"/>
+
+  <g transform="translate(1012 472) rotate(25)">
+    <ellipse cx="0" cy="0" rx="17" ry="23" fill="#e6bb57" stroke="#f8edc8" stroke-width="4"/>
+    <path d="m-12-13 24 26m-16-33 24 26m-30-8 21 22" fill="none" stroke="#fff1bf" stroke-width="1.7" opacity=".9"/>
+    <path d="m0 22 13 73" fill="none" stroke="#f3f3df" stroke-width="7" stroke-linecap="round"/>
+    <path d="m10 91 8 24" fill="none" stroke="#25483a" stroke-width="11" stroke-linecap="round"/>
+  </g>
+
+  <path d="M0 671h1200v29H0z" fill="#edf1e9" opacity=".75"/>
+</svg>

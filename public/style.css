@@ -69,23 +69,15 @@ p { margin: 0 0 1rem; }
   cursor: pointer;
 }
 .button:hover { background: var(--accent-dark); }
-.image-placeholder {
-  display: grid;
-  min-height: 280px;
-  place-items: center;
-  padding: 1.5rem;
-  border: 2px dashed #9aa79d;
-  background: var(--surface);
-  color: var(--muted);
-  text-align: center;
-}
+.feature-image { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: .6rem; background: var(--surface); }
+.hero-image { aspect-ratio: 12 / 7; object-fit: cover; }
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-bottom: 3rem; }
 .card, .form-card, .stat-card { padding: 1.4rem; border: 1px solid var(--line); border-radius: .5rem; background: #fff; }
 .card p:last-child { margin-bottom: 0; }
 .page-heading { padding: 3rem 0 1.5rem; }
 .centered { text-align: center; }
 .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2rem; padding-bottom: 3rem; }
-.about-grid > .image-placeholder { min-height: 380px; }
+.about-image { align-self: start; aspect-ratio: 9 / 11; object-fit: cover; }
 .team-list { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1rem; }
 .team-list dt { font-weight: 700; }
 .team-list dd { margin: 0; }
@@ -123,7 +115,6 @@ p { margin: 0 0 1rem; }
   .site-header { align-items: flex-start; flex-direction: column; }
   .hero, .about-grid { grid-template-columns: 1fr; gap: 1.5rem; padding: 2.5rem 0; }
   .cards { grid-template-columns: 1fr; }
-  .image-placeholder { min-height: 220px; }
 }
 
 @media (max-width: 480px) {
